@@ -1,0 +1,8 @@
+demo/checkout / PR #81 (a52738c0)
+payment.py (base line 2) — The earlier fix added this check. The proposed code removes it. A retried order was charged twice. Reuse the existing receipt before calling the payment gateway. Submit the same order twice and verify that the gateway receives exactly one charge.
+Issue #41 · Fix #52
+Fix commit 3db122f216ca0c312ed86aa98b089a7fd92111a0
+Decision: Review requested
+Band reviewer: Which evidence supports this decision? What would disprove the risk?
+Revision a52738c04c5ef74fe1806f3637afc3118e59dd0c
+Read the supplied evidence only. Use no tools. Return just a JSON object with the exact fix commit in "commit", revision in "head", one "verdict" (review, covered or uncertain), and one "test" (retry, precondition or original_issue).

@@ -1,0 +1,7 @@
+2026-12-17 14:43:14 UTC
+Hindsight only. No OpenAI calls.
+narrowed review No memory []
+narrowed capture Review ['Retain · fix-8408221', 'Recall · 1 matched', 'Reflect · citation checked. OpenAI off. Evidence preview only.', 'Retain · review-0869']
+narrowed false_alarm Quiet ['Retain · vote-fbc24c', 'Recall · 2 matched']
+removed review Review ['Recall · 1 matched', 'Reflect · citation checked. OpenAI off. Evidence preview only.', 'Retain · review-26b6']
+Hindsight memory replay passed. This synthetic bank remains available for inspection.

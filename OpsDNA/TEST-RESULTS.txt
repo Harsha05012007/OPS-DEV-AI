@@ -1,0 +1,92 @@
+test_band_before_review (test_delivery.FeedbackTests) ... ok
+test_band_valid_and_isolated (test_delivery.FeedbackTests) ... ok
+test_history_delete (test_delivery.FeedbackTests) ... ok
+test_history_respects_scope (test_delivery.FeedbackTests) ... ok
+test_history_survives_restart (test_delivery.FeedbackTests) ... ok
+test_refuse_wrong_revision (test_delivery.FeedbackTests) ... ok
+test_different_base (test_delivery.PublicTests) ... ok
+test_fixture_replay (test_delivery.PublicTests) ... ok
+test_invalid_public_input (test_delivery.PublicTests) ... ok
+test_private (test_delivery.PublicTests) ... ok
+test_property_setter_and_overloads (test_delivery.PublicTests) ... ok
+test_public_preview (test_delivery.PublicTests) ... ok
+test_real_flask_change (test_delivery.PublicTests) ... ok
+test_redaction (test_delivery.PublicTests) ... ok
+test_trace (test_delivery.PublicTests) ... ok
+test_wrong_history (test_delivery.PublicTests) ... ok
+test_bad_json (test_openai.OpenAITests) ... ok
+test_extra_fields (test_openai.OpenAITests) ... ok
+test_fabricated_reference (test_openai.OpenAITests) ... ok
+test_incomplete (test_openai.OpenAITests) ... ok
+test_key_missing (test_openai.OpenAITests) ... ok
+test_link (test_openai.OpenAITests) ... ok
+test_model_override (test_openai.OpenAITests) ... ok
+test_refusal (test_openai.OpenAITests) ... ok
+test_request (test_openai.OpenAITests) ... ok
+test_unverified (test_openai.OpenAITests) ... ok
+test_charge_count (test_openai.PaymentTests) ... ok
+test_negative_feedback_cannot_hide_uncovered_risk (test_openai.PaymentTests) ... ok
+test_confirm_delete (test_review.RequestTests) ... ok
+test_host (test_review.RequestTests) ... ok
+test_origin (test_review.RequestTests) ... ok
+test_valid (test_review.RequestTests) ... ok
+test_wrong_token (test_review.RequestTests) ... ok
+test_ambiguous (test_review.ReviewTests) ... ok
+test_bad_code (test_review.ReviewTests) ... ok
+test_cannot_vote_blind (test_review.ReviewTests) ... ok
+test_citation (test_review.ReviewTests) ... ok
+test_cloud_delete (test_review.ReviewTests) ... ok
+test_cloud_payload (test_review.ReviewTests) ... ok
+test_cloud_requires_hindsight (test_review.ReviewTests) ... ok
+test_dns_error_has_no_secrets (test_review.ReviewTests) ... ok
+test_erase (test_review.ReviewTests) ... ok
+test_git_stable (test_review.ReviewTests) ... ok
+test_github (test_review.ReviewTests) ... ok
+test_held_feedback (test_review.ReviewTests) ... ok
+test_irrelevant_change (test_review.ReviewTests) ... ok
+test_isolation (test_review.ReviewTests) ... ok
+test_memory_required (test_review.ReviewTests) ... ok
+test_memory_without_openai (test_review.ReviewTests) ... ok
+test_move (test_review.ReviewTests) ... ok
+test_narrowed (test_review.ReviewTests) ... ok
+test_no_duplicate_preview_stored (test_review.ReviewTests) ... ok
+test_no_live_fallback (test_review.ReviewTests) ... ok
+test_no_memory (test_review.ReviewTests) ... ok
+test_policy (test_review.ReviewTests) ... ok
+test_protect_removal (test_review.ReviewTests) ... ok
+test_provider_down (test_review.ReviewTests) ... ok
+test_rejected_draft (test_review.ReviewTests) ... ok
+test_removed (test_review.ReviewTests) ... ok
+test_restart (test_review.ReviewTests) ... ok
+test_unlinked (test_review.ReviewTests) ... ok
+test_untrusted_slug (test_review.ReviewTests) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 2.587s
+
+OK
+removed     review       No memory
+removed     capture      Review
+narrowed    review       Review
+narrowed    false_alarm  Quiet
+removed     review       Review
+unsafe      review       Review
+unsafe      false_alarm  Review
+moved       review       Quiet
+unknown     review       Quiet
+Synthetic gateway calls for two submissions of the same order
+fixed 1
+removed 2
+moved 1
+covered (unverified) 0
+uncovered (unverified) 2
+covered (verified) 1
+PASS  Assets, private session, and initial dashboard
+PASS  Evidence, one preview, handover, and clipboard
+PASS  Feedback, reload, undo, uncovered path, removal, moved and missing evidence
+PASS  Cloud opt-in, bank separation, memory-only mode and feedback (mock service)
+PASS  Outage recovery, model verification and rejected drafts (mock services)
+PASS  Deletion confirmation and scope in temporary database
+PASS  Band reply checks, timeline, public PR import and failed reload (fixtures)
+Completed 63 in-memory HTTP requests.
+Rehearsal interaction checks passed (simulated DOM).

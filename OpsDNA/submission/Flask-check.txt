@@ -1,0 +1,10 @@
+Public code sample | pallets/flask PR 6013
+https://github.com/pallets/flask/commit/dcbede0cb00df32e7f1895e19e37d5f40a75d1f6
+File src/flask/sansio/app.py
+Function select_jinja_autoescape
+Extracted the before and after executable statements of the published hunk.
+Restored Python indentation and omitted the docstring and type annotations.
+PASS  Original conditional exits detected 1
+PASS  Changed guard candidates 0 after case-insensitive extension handling
+PASS  Positive control removing the exit in memory detected 1 removal
+Scope limited to the analyzer. GitHub REST and provenance resolution were not exercised by this check.

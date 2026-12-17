@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpsDNA · Review desk</title>
+<link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="bar">
+<strong class="brand"><svg width="30" height="34" viewBox="0 0 30 34" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M5 3C5 18 25 15 25 31M25 3C25 18 5 15 5 31M6 7H24M6 27H24M11 12H19M11 22H19"/></svg>OpsDNA</strong>
+<span class="desk">Review desk</span><span class="spacer"></span><span class="mode" id="mode">Local rehearsal</span>
+<button id="toggle">Connect cloud</button>
+</div></header>
+<main>
+<section class="heading"><div><small id="repo">DEMO / CHECKOUT</small>
+<h1>Could this bring a bug back?</h1>
+<p>Compare a proposed change with the reason for the original fix.</p></div>
+<button id="run">↻ &nbsp; Replay review</button></section>
+<section id="github" class="loadbar"><label for="prurl">Public GitHub PR</label><input id="prurl" type="url" placeholder="https://github.com/owner/repository/pull/123" autocomplete="off"><button id="example">Try Flask #6013</button><button class="primary" id="loadpr">Inspect PR</button></section>
+<p id="loadinfo" hidden></p>
+<nav id="cases" aria-label="Proposed changes">
+<button data-case="removed" class="active">Removed check</button>
+<button data-case="narrowed">Narrowed check</button>
+<button data-case="unsafe">Uncovered path</button>
+<button data-case="moved">Moved check</button>
+<button data-case="unknown">Missing evidence</button>
+<button data-case="public" id="public" hidden>Public PR</button>
+</nav>
+<div id="notice" role="status" hidden></div>
+<div class="grid">
+<div class="col">
+<section class="card">
+<div class="row"><small id="pr">PULL REQUEST</small><span id="kind">Synthetic history</span></div>
+<h2 id="name">payment.py</h2>
+<pre id="diff" aria-label="Code diff"></pre>
+<div class="split">
+<div><small>WITHOUT MEMORY</small><h3>Change only</h3><p id="before">No historical explanation.</p></div>
+<div><small>WITH MEMORY</small><h3 id="decision">Checking…</h3><p id="why"></p></div>
+</div></section>
+<section class="card" id="simulation" hidden>
+<small>PAYMENT REPLAY · SYNTHETIC</small>
+<h2>Two attempts with the same order</h2>
+<div class="metrics"><div><b id="original"></b>Before change</div><div><b id="verified"></b>After · verified</div><div><b id="unverified"></b>After · unverified</div></div>
+<p id="outcome"></p><p class="legend">Counts show calls to a simulated gateway. A review still requires historical evidence.</p>
+</section>
+<section class="card" id="preview" hidden>
+<div class="row"><small>COMMENT PREVIEW</small><span>Posting disabled</span></div>
+<p id="comment"></p><p id="ai" hidden></p>
+<div class="actions"><button id="yes">Useful</button><button id="no">False alarm</button><span id="feedback"></span></div>
+</section>
+<section class="card" id="suppressed" hidden><h3>Feedback applied</h3><p>The matching warning is hidden. Review the handover before changing your verdict.</p><button id="undo">Mark useful and replay</button></section>
+</div>
+<aside class="col">
+<section class="card memory">
+<div class="row"><small>REPOSITORY MEMORY</small><span id="source">Local</span></div>
+<h2 id="lessonTitle">Why the check exists</h2>
+<p id="lesson"></p>
+<div id="trail"></div><p id="verify">Confirm the issue and fix belong together before saving.</p>
+<button id="capture" class="primary">Verify &amp; save fix</button>
+<details id="details"><summary>Memory activity</summary>
+<p id="bank"></p><div id="activity"></div></details>
+</section>
+<section id="timeline" class="card"><small>LEARNING HISTORY</small><h2>What the team remembers</h2>
+<div class="metrics"><div><b id="fixes">0</b>Fixes</div><div><b id="previews">0</b>Previews</div><div><b id="votes">0</b>Rated patterns</div></div>
+<p id="learned"></p><details><summary>Recent decisions</summary><div id="events"></div><button id="export">Export history</button></details></section>
+<section class="card"><small>SHIFT HANDOVER</small><h2>Brief the next engineer</h2>
+<p id="check">Save a linked fix to prepare a review brief for Band AI Desktop.</p>
+<button id="handoff" disabled>View handover ↗</button>
+</section>
+</aside></div>
+<section id="diagnostics" class="card" hidden aria-live="polite"><small>Dashboard checks</small><h3 id="testStatus"></h3><p id="testReport"></p></section>
+<footer><button id="diagnose" disabled>Run dashboard checks</button><span id="foot">Synthetic case · No GitHub writes</span><button id="clear">Delete repository memory</button></footer>
+</main>
+<dialog id="brief"><small>BAND AI DESKTOP</small><h2>Review handover</h2><p>Review this text before manually sharing it with a teammate or Band reviewer.</p>
+<textarea readonly id="text" rows="12"></textarea><div class="actions"><button id="copy" class="primary">Copy brief</button><button id="close">Close</button></div>
+<section id="bandPanel"><h3>Band Desktop review</h3><p>Paste the brief into a private Band room and mention your reviewer. Import its JSON response here. Imported suggestions stay separate from developer votes.</p>
+<div class="actions"><a href="https://docs.band.ai/band-desktop/install" target="_blank" rel="noopener noreferrer">Band setup</a><button id="packet">Save brief</button></div>
+<textarea id="reply" rows="3" placeholder="Paste reviewer JSON here" aria-label="Band response"></textarea>
+<button id="import">Check and save reply</button><p id="bandstatus" role="status"></p></section></dialog>
+</body></html>
